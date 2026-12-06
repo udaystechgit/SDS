@@ -94,7 +94,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 text-xs text-white/50 flex flex-wrap items-center justify-between gap-3">
           <span>© {new Date().getFullYear()} SDS Consulting Services. All rights reserved.</span>
-          <span>Green Bay, WI • Built for enterprise data centers</span>
+          <span>Caledonia, WI • Built for enterprise data centers</span>
         </div>
       </div>
     </footer>
