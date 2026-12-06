@@ -70,7 +70,7 @@ function AboutPage() {
       <PageHero
         eyebrow="About SDS"
         title="Built for the Future of AI Infrastructure"
-        description="Based in Green Bay, Wisconsin, SDS Consulting Services blends elite consulting rigor with hands-on data center expertise."
+        description="Based in Caledonia, Wisconsin, SDS Consulting Services blends elite consulting rigor with hands-on data center expertise."
         image="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1920&q=80"
         showLogo
       />
@@ -91,7 +91,7 @@ function AboutPage() {
               Our Story
             </div>
             <h2 className="mt-3 text-3xl md:text-5xl font-heading font-bold">
-              From Green Bay, for the world's data centers.
+              From Caledonia, for the world's data centers.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
               SDS was founded by veteran data center engineers who saw a gap between traditional
