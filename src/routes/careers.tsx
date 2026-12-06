@@ -251,7 +251,7 @@ function CareersPage() {
       <PageHero
         eyebrow="Careers"
         title="Build Your Career in AI Infrastructure"
-        description="Join a Green Bay-headquartered team deploying the data centers that power tomorrow's AI."
+        description="Join a Caledonia-headquartered team deploying the data centers that power tomorrow's AI."
         image="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=80"
         showLogo
       />
