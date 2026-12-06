@@ -118,7 +118,7 @@ function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Let's Talk About Your Infrastructure Needs"
-        description="Tell us about your project. Our Green Bay team will respond within one business day."
+        description="Tell us about your project. Our Caledonia team will respond within one business day."
         image="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1920&q=80"
       />
 
@@ -315,9 +315,9 @@ function ContactPage() {
               />
             </div>
             <div className="rounded-3xl bg-card border border-border p-6">
-              <h3 className="font-heading font-bold">Green Bay Headquarters</h3>
+              <h3 className="font-heading font-bold">Caledonia Headquarters</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Our Green Bay office supports SDS Consulting Services operations, recruiting, and
+                Our Caledonia office supports SDS Consulting Services operations, recruiting, and
                 client coordination. Visits by appointment only.
               </p>
             </div>
