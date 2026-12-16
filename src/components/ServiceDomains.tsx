@@ -41,14 +41,14 @@ const dcServices = [
 
 export function ServiceDomains() {
   return (
-    <section className="py-24 bg-background">
+    <section className="py-16 lg:py-24 bg-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-[color:var(--brand-bright)]/10 text-[color:var(--brand-deep)]">
             What we do
           </div>
           <h2 className="mt-4 text-3xl md:text-5xl font-heading font-bold">
-            Our <span className="text-gradient-brand">Service Domains</span>
+            Our <span className="text-gradient-brand">Core Capabilities</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
             From AI infrastructure to physical rack & stack — one partner for every layer of the
@@ -58,7 +58,7 @@ export function ServiceDomains() {
 
         <div className="mt-16 grid gap-8 lg:grid-cols-2">
           {/* IT & AI */}
-          <div className="relative rounded-3xl overflow-hidden border border-border bg-card shadow-brand">
+          <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-sm">
             <div className="img-hover-zoom h-56">
               <img
                 src="https://images.unsplash.com/photo-1591808216268-ce0b82787efe?auto=format&fit=crop&w=1400&q=80"
@@ -68,9 +68,9 @@ export function ServiceDomains() {
               />
               <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-t from-card via-card/30 to-transparent" />
             </div>
-            <div className="p-8">
+            <div className="p-5 sm:p-8">
               <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
-                Category A
+                Technology solutions
               </div>
               <h3 className="mt-2 text-2xl md:text-3xl font-heading font-bold">IT & AI Services</h3>
               <ul className="mt-6 grid sm:grid-cols-2 gap-4">
@@ -100,7 +100,7 @@ export function ServiceDomains() {
           </div>
 
           {/* DC & Infra */}
-          <div className="relative rounded-3xl overflow-hidden border border-border bg-card shadow-brand">
+          <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-sm">
             <div className="img-hover-zoom h-56">
               <img
                 src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80"
@@ -110,9 +110,9 @@ export function ServiceDomains() {
               />
               <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-t from-card via-card/30 to-transparent" />
             </div>
-            <div className="p-8">
+            <div className="p-5 sm:p-8">
               <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
-                Category B
+                Infrastructure & workforce
               </div>
               <h3 className="mt-2 text-2xl md:text-3xl font-heading font-bold">
                 Data Center & Infrastructure
