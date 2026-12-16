@@ -11,25 +11,26 @@ const capabilities = [
 
 export function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#081b32] text-white">
-      <img src={heroFallback} alt="" aria-hidden="true" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" fetchPriority="high"/>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#06152b] via-[#06152b]/90 to-[#06152b]/40"/>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#06152b] via-transparent to-[#06152b]/20"/>
-      <div className="mx-auto flex min-h-[560px] max-w-7xl items-center px-4 py-20 sm:px-6 md:py-28 lg:min-h-[660px] lg:px-8">
-        <div className="min-w-0 max-w-4xl">
-          <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">Enterprise infrastructure & workforce solutions</p>
-          <h1 className="mt-5 font-heading text-4xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">Building the infrastructure<br className="hidden lg:block"/> <span className="text-sky-300">of tomorrow.</span></h1>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">SDS Consulting Services connects skilled technical professionals with AI infrastructure, data center operations and enterprise technology projects.</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <Link to="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-700">Partner with us <ArrowRight className="h-4 w-4"/></Link>
-            <Link to="/services" className="inline-flex min-h-12 items-center justify-center rounded-lg border border-slate-400 px-6 py-3 font-semibold text-white hover:bg-white/10">Explore services</Link>
-            <Link to="/careers" className="inline-flex min-h-12 items-center justify-center px-3 py-3 font-semibold text-sky-200 hover:text-white">View careers</Link>
+    <section className="bg-white text-slate-900">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 sm:px-8 lg:grid-cols-2 lg:gap-14 lg:py-20">
+        <div className="min-w-0">
+          <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-widest text-blue-800"><span className="h-0.5 w-8 shrink-0 bg-blue-600"/> Technology • Infrastructure • Talent</p>
+          <h1 className="mt-6 font-heading text-4xl font-bold leading-[1.12] tracking-tight text-[#10243e] sm:text-5xl xl:text-6xl">Building the infrastructure <span className="text-blue-700">of tomorrow.</span></h1>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">AI data center infrastructure, IT consulting and technical staffing — connected through one enterprise partner.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link to="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-blue-700 px-6 py-3 font-semibold text-white hover:bg-blue-800">Partner with us <ArrowRight className="h-4 w-4"/></Link>
+            <Link to="/services" className="inline-flex min-h-12 items-center justify-center rounded-md border border-slate-300 px-6 py-3 font-semibold text-slate-900 hover:bg-slate-100">Explore services</Link>
           </div>
+          <Link to="/careers" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-800 hover:underline">Looking for your next opportunity? View careers <ArrowRight className="h-4 w-4 shrink-0"/></Link>
+        </div>
+        <div className="min-w-0 overflow-hidden rounded-xl bg-[#10243e]">
+          <img src={heroFallback} alt="AI data center infrastructure" className="aspect-[5/4] w-full object-cover" fetchPriority="high"/>
+          <div className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 text-white"><span className="text-sm font-semibold">Infrastructure built around people</span><span className="text-xs text-sky-200">SDS Consulting Services</span></div>
         </div>
       </div>
-      <div className="border-t border-white/20 bg-[#06152b]/90">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 py-6 sm:px-6 lg:grid-cols-4 lg:px-8">
-          {capabilities.map(({label,icon:Icon})=><div key={label} className="flex min-w-0 items-center gap-3 text-sm font-medium"><Icon className="h-5 w-5 shrink-0 text-sky-300"/><span>{label}</span></div>)}
+      <div className="border-y border-slate-200 bg-slate-50">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-5 px-5 py-7 sm:px-8 lg:grid-cols-4">
+          {capabilities.map(({label,icon:Icon})=><div key={label} className="flex min-w-0 items-center gap-3 text-sm font-semibold text-slate-800"><Icon className="h-5 w-5 shrink-0 text-blue-700"/><span>{label}</span></div>)}
         </div>
       </div>
     </section>
