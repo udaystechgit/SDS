@@ -41,14 +41,14 @@ const dcServices = [
 
 export function ServiceDomains() {
   return (
-    <section className="py-16 lg:py-24 bg-background">
+    <section className="py-16 lg:py-24 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto">
+        <div className="max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-[color:var(--brand-bright)]/10 text-[color:var(--brand-deep)]">
             What we do
           </div>
           <h2 className="mt-4 text-3xl md:text-5xl font-heading font-bold">
-            Our <span className="text-gradient-brand">Core Capabilities</span>
+            Our <span className="text-blue-700">Core Capabilities</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
             From AI infrastructure to physical rack & stack — one partner for every layer of the
@@ -56,20 +56,19 @@ export function ServiceDomains() {
           </p>
         </div>
 
-        <div className="mt-16 grid gap-8 lg:grid-cols-2">
+        <div className="mt-10 grid gap-6 lg:grid-cols-2">
           {/* IT & AI */}
           <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-sm">
-            <div className="img-hover-zoom h-56">
+            <div className="h-56 bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1591808216268-ce0b82787efe?auto=format&fit=crop&w=1400&q=80"
                 alt="AI infrastructure and GPU clusters"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-t from-card via-card/30 to-transparent" />
             </div>
             <div className="p-5 sm:p-8">
-              <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
+              <div className="text-xs font-bold uppercase tracking-wider text-blue-700">
                 Technology solutions
               </div>
               <h3 className="mt-2 text-2xl md:text-3xl font-heading font-bold">IT & AI Services</h3>
@@ -78,12 +77,12 @@ export function ServiceDomains() {
                   const Icon = s.icon;
                   return (
                     <li key={s.title} className="flex gap-3">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gradient-brand text-white">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-800">
                         <Icon className="h-5 w-5" />
                       </span>
                       <div>
                         <div className="font-semibold text-sm">{s.title}</div>
-                        <div className="text-xs text-muted-foreground">{s.text}</div>
+                        <div className="mt-1 text-sm text-slate-600">{s.text}</div>
                       </div>
                     </li>
                   );
@@ -101,17 +100,16 @@ export function ServiceDomains() {
 
           {/* DC & Infra */}
           <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-sm">
-            <div className="img-hover-zoom h-56">
+            <div className="h-56 bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80"
                 alt="Data center technicians working on server racks"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-t from-card via-card/30 to-transparent" />
             </div>
             <div className="p-5 sm:p-8">
-              <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
+              <div className="text-xs font-bold uppercase tracking-wider text-blue-700">
                 Infrastructure & workforce
               </div>
               <h3 className="mt-2 text-2xl md:text-3xl font-heading font-bold">
@@ -122,12 +120,12 @@ export function ServiceDomains() {
                   const Icon = s.icon;
                   return (
                     <li key={s.title} className="flex gap-3">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[color:var(--navy)] text-white">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-800">
                         <Icon className="h-5 w-5" />
                       </span>
                       <div>
                         <div className="font-semibold text-sm">{s.title}</div>
-                        <div className="text-xs text-muted-foreground">{s.text}</div>
+                        <div className="mt-1 text-sm text-slate-600">{s.text}</div>
                       </div>
                     </li>
                   );
