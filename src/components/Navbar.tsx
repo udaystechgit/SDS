@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
+import { COMPANY_PHONE_DISPLAY, COMPANY_PHONE_TEL } from "@/lib/company";
 import logo from "@/assets/brand/sds-logo-transparent.png";
 
 const links = [
@@ -13,20 +14,10 @@ const links = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
-    onScroll();
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all ${
-        scrolled ? "glass shadow-sm" : "bg-transparent"
-      }`}
+      className="fixed top-0 inset-x-0 z-50 border-b border-slate-200 bg-white text-slate-900 shadow-sm"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex min-w-0 items-center gap-3 group">
@@ -45,7 +36,7 @@ export function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1">
+        <nav className="hidden xl:flex items-center gap-1">
           {links.map((l) => (
             <Link
               key={l.to}
@@ -58,11 +49,11 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href="tel:+16144011725"
+            href={`tel:${COMPANY_PHONE_TEL}`}
             className="ml-3 inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold text-[color:var(--brand-deep)] border border-border bg-white/80 hover:bg-secondary transition-colors"
           >
             <Phone className="h-4 w-4" />
-            +1 614-401-1725
+            {COMPANY_PHONE_DISPLAY}
           </a>
           <Link
             to="/contact"
@@ -73,8 +64,8 @@ export function Navbar() {
         </nav>
 
         <button
-          aria-label="Toggle menu"
-          className="md:hidden p-2 rounded-md hover:bg-secondary"
+          aria-label="Toggle menu" aria-expanded={open} aria-controls="mobile-navigation"
+          className="xl:hidden p-2 rounded-md hover:bg-secondary"
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -82,7 +73,7 @@ export function Navbar() {
       </div>
 
       {open && (
-        <div className="md:hidden glass border-t border-border">
+        <div id="mobile-navigation" className="xl:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white border-t border-border">
           <div className="px-4 py-3 flex flex-col gap-1">
             {links.map((l) => (
               <Link
@@ -104,12 +95,12 @@ export function Navbar() {
               Get a Quote
             </Link>
             <a
-              href="tel:+16144011725"
+              href={`tel:${COMPANY_PHONE_TEL}`}
               onClick={() => setOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-[color:var(--brand-deep)] border border-border bg-white"
             >
               <Phone className="h-4 w-4" />
-              +1 614-401-1725
+              {COMPANY_PHONE_DISPLAY}
             </a>
           </div>
         </div>
