@@ -58,11 +58,11 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href="tel:+12622709899"
+            href="tel:+16144011725"
             className="ml-3 inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold text-[color:var(--brand-deep)] border border-border bg-white/80 hover:bg-secondary transition-colors"
           >
             <Phone className="h-4 w-4" />
-            +1 262-270-9899
+            +1 614-401-1725
           </a>
           <Link
             to="/contact"
@@ -104,12 +104,12 @@ export function Navbar() {
               Get a Quote
             </Link>
             <a
-              href="tel:+12622709899"
+              href="tel:+16144011725"
               onClick={() => setOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-[color:var(--brand-deep)] border border-border bg-white"
             >
               <Phone className="h-4 w-4" />
-              +1 262-270-9899
+              +1 614-401-1725
             </a>
           </div>
         </div>
