@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/SiteShell";
 import { Hero } from "@/components/Hero";
 import { ServiceDomains } from "@/components/ServiceDomains";
 import { CtaBanner } from "@/components/CtaBanner";
-import { Quote, Users, Server, Globe2 } from "lucide-react";
+import { Users, Server, Globe2, ShieldCheck } from "lucide-react";
 import { buildSeoMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
@@ -19,10 +19,10 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { icon: Users, value: "500+", label: "Certified Technicians" },
-  { icon: Server, value: "120+", label: "Data Centers Served" },
-  { icon: Globe2, value: "24/7", label: "Global NOC Coverage" },
-  { icon: Quote, value: "99.99%", label: "Uptime Delivered" },
+  { icon: Users, value: "Workforce", label: "Technical staffing" },
+  { icon: Server, value: "Infrastructure", label: "Data center deployment" },
+  { icon: Globe2, value: "Technology", label: "IT & cloud services" },
+  { icon: ShieldCheck, value: "Safety", label: "Operational focus" },
 ];
 
 function Index() {
@@ -36,12 +36,12 @@ function Index() {
           {stats.map((s) => {
             const Icon = s.icon;
             return (
-              <div key={s.label} className="flex items-center gap-4">
+              <div key={s.label} className="flex min-w-0 flex-col items-start gap-3 sm:flex-row sm:items-center">
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-brand text-white shadow-brand">
                   <Icon className="h-5 w-5" />
                 </span>
                 <div>
-                  <div className="font-heading text-2xl font-bold text-[color:var(--brand-deep)]">
+                  <div className="font-heading text-base sm:text-lg font-bold text-[color:var(--brand-deep)]">
                     {s.value}
                   </div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground">
@@ -57,7 +57,7 @@ function Index() {
       <ServiceDomains />
 
       {/* Why SDS */}
-      <section className="py-24 bg-secondary">
+      <section className="py-16 lg:py-24 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <div className="img-hover-zoom rounded-3xl overflow-hidden shadow-brand">
             <img
@@ -72,7 +72,7 @@ function Index() {
               Why SDS
             </div>
             <h2 className="mt-3 text-3xl md:text-5xl font-heading font-bold">
-              Enterprise quality, <span className="text-gradient-brand">delivered fast</span>.
+              Built for <span className="text-gradient-brand">enterprise operations</span>.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
               SDS Consulting Services brings the rigor of top-tier consulting firms to the
@@ -81,11 +81,11 @@ function Index() {
             </p>
             <ul className="mt-8 grid sm:grid-cols-2 gap-4 text-sm">
               {[
-                "Vetted, certified technicians",
-                "SLA-backed response times",
+                "Technical workforce sourcing",
+                "Service-level planning",
                 "Vendor-neutral architecture",
                 "Hyperscaler-ready workflows",
-                "24/7 NOC & remote hands",
+                "NOC & remote hands support",
                 "Compliance & safety first",
               ].map((t) => (
                 <li key={t} className="flex items-center gap-3">
