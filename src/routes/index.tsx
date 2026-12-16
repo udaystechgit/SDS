@@ -1,9 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/SiteShell";
 import { Hero } from "@/components/Hero";
 import { ServiceDomains } from "@/components/ServiceDomains";
 import { CtaBanner } from "@/components/CtaBanner";
-import { Users, Server, Globe2, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { buildSeoMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
@@ -18,52 +18,21 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const stats = [
-  { icon: Users, value: "Workforce", label: "Technical staffing" },
-  { icon: Server, value: "Infrastructure", label: "Data center deployment" },
-  { icon: Globe2, value: "Technology", label: "IT & cloud services" },
-  { icon: ShieldCheck, value: "Safety", label: "Operational focus" },
-];
-
 function Index() {
   return (
     <SiteShell>
       <Hero />
 
-      {/* Stats strip */}
-      <section className="bg-white border-y border-border">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-2 md:grid-cols-4 gap-6">
-          {stats.map((s) => {
-            const Icon = s.icon;
-            return (
-              <div key={s.label} className="flex min-w-0 flex-col items-start gap-3 sm:flex-row sm:items-center">
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-brand text-white shadow-brand">
-                  <Icon className="h-5 w-5" />
-                </span>
-                <div>
-                  <div className="font-heading text-base sm:text-lg font-bold text-[color:var(--brand-deep)]">
-                    {s.value}
-                  </div>
-                  <div className="text-xs uppercase tracking-wider text-muted-foreground">
-                    {s.label}
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
       <ServiceDomains />
 
       {/* Why SDS */}
-      <section className="py-16 lg:py-24 bg-secondary">
+      <section className="py-16 lg:py-24 bg-slate-50">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-          <div className="img-hover-zoom rounded-3xl overflow-hidden shadow-brand">
+          <div className="rounded-xl overflow-hidden bg-slate-200">
             <img
               src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80"
               alt="Modern AI data center infrastructure"
-              className="h-full w-full object-cover"
+              className="aspect-[5/4] w-full object-cover"
               loading="lazy"
             />
           </div>
@@ -72,12 +41,10 @@ function Index() {
               Why SDS
             </div>
             <h2 className="mt-3 text-3xl md:text-5xl font-heading font-bold">
-              Built for <span className="text-gradient-brand">enterprise operations</span>.
+              Built for <span className="text-blue-700">enterprise operations</span>.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
-              SDS Consulting Services brings the rigor of top-tier consulting firms to the
-              specialized world of AI data center operations. We blend skilled manpower with deep
-              technical expertise to keep your infrastructure performing at peak.
+              SDS Consulting Services combines technical staffing and infrastructure services to support enterprise technology projects, from deployment to ongoing operations.
             </p>
             <ul className="mt-8 grid sm:grid-cols-2 gap-4 text-sm">
               {[
@@ -89,15 +56,32 @@ function Index() {
                 "Compliance & safety first",
               ].map((t) => (
                 <li key={t} className="flex items-center gap-3">
-                  <span className="h-2 w-2 rounded-full bg-gradient-brand" />
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-blue-700" />
                   {t}
                 </li>
               ))}
             </ul>
+            <Link to="/about" className="mt-8 inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline">About SDS <ArrowRight className="h-4 w-4"/></Link>
           </div>
         </div>
       </section>
 
+      <section className="bg-white py-16 lg:py-20">
+        <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-2">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-9">
+            <p className="text-xs font-bold uppercase tracking-widest text-blue-700">For businesses</p>
+            <h2 className="mt-3 text-2xl font-bold text-slate-900">Build your technical workforce.</h2>
+            <p className="mt-3 text-slate-600">Discuss your staffing, infrastructure and technology requirements with our team.</p>
+            <Link to="/contact" className="mt-6 inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline">Talk to our team <ArrowRight className="h-4 w-4"/></Link>
+          </div>
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-9">
+            <p className="text-xs font-bold uppercase tracking-widest text-blue-700">For professionals</p>
+            <h2 className="mt-3 text-2xl font-bold text-slate-900">Find your next opportunity.</h2>
+            <p className="mt-3 text-slate-600">Explore technical roles in data centers, infrastructure and enterprise technology.</p>
+            <Link to="/careers" className="mt-6 inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline">Explore careers <ArrowRight className="h-4 w-4"/></Link>
+          </div>
+        </div>
+      </section>
       <CtaBanner />
     </SiteShell>
   );
