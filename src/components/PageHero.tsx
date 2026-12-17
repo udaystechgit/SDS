@@ -1,4 +1,4 @@
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import logo from "@/assets/brand/sds-logo-v2.png";
 
 interface PageHeroProps {
   eyebrow?: string;
