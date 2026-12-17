@@ -1,3 +1,5 @@
+import logo from "@/assets/brand/sds-logo-transparent.png";
+
 interface PageHeroProps {
   eyebrow?: string;
   title: string;
@@ -6,42 +8,17 @@ interface PageHeroProps {
   showLogo?: boolean;
 }
 
-import logo from "@/assets/brand/sds-logo-transparent.png";
-
 export function PageHero({ eyebrow, title, description, image, showLogo }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-[color:var(--navy)] text-white">
-      {image && (
-        <>
-          <img
-            src={image}
-            alt=""
-            className="absolute inset-0 h-full w-full object-cover opacity-30"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[color:var(--navy)] via-[color:var(--navy)]/85 to-transparent" />
-        </>
-      )}
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 md:py-28">
-        <div className="max-w-3xl">
-          {showLogo && (
-            <img
-              src={logo}
-              alt="SDS Consulting Services"
-              className="mb-6 h-auto w-32 object-contain drop-shadow-[0_0_24px_rgba(255,255,255,0.28)] sm:w-40"
-            />
-          )}
-          {eyebrow && (
-            <div className="text-xs uppercase tracking-[0.25em] text-[color:var(--brand-bright)] font-semibold">
-              {eyebrow}
-            </div>
-          )}
-          <h1 className="mt-3 text-4xl md:text-6xl font-heading font-bold leading-tight">
-            {title}
-          </h1>
-          {description && (
-            <p className="mt-5 text-lg text-white/80 max-w-2xl leading-relaxed">{description}</p>
-          )}
+    <section className="border-b border-slate-200 bg-white text-slate-900">
+      <div className={`mx-auto grid max-w-7xl items-center gap-8 px-5 py-10 sm:px-8 lg:py-14 ${image ? "lg:grid-cols-[1.15fr_1fr]" : ""}`}>
+        <div className="min-w-0 max-w-3xl">
+          {showLogo && <img src={logo} alt="SDS Consulting Services" className="mb-5 h-auto w-32 object-contain"/>}
+          {eyebrow && <p className="text-xs font-bold uppercase tracking-widest text-[color:var(--brand-deep)]">{eyebrow}</p>}
+          <h1 className="mt-3 font-heading text-3xl font-bold leading-tight tracking-tight text-[color:var(--brand-deep)] sm:text-4xl lg:text-5xl">{title}</h1>
+          {description && <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">{description}</p>}
         </div>
+        {image && <div className="overflow-hidden rounded-lg bg-slate-100"><img src={image} alt="" className="aspect-[16/9] w-full object-cover"/></div>}
       </div>
     </section>
   );
