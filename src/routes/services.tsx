@@ -127,16 +127,16 @@ const dc: Service[] = [
 function ServiceCard({ s }: { s: Service }) {
   const Icon = s.icon;
   return (
-    <article className="group rounded-xl overflow-hidden border border-border bg-card shadow-sm hover:shadow-sm transition-shadow">
-      <div className="h-48">
+    <article className="group grid gap-8 border-t border-slate-300 py-8 lg:grid-cols-[1fr_1.2fr] lg:items-center">
+      <div className="aspect-[16/9] overflow-hidden bg-slate-200">
         <img src={s.image} alt={s.title} className="h-full w-full object-cover" loading="lazy" />
       </div>
-      <div className="p-6">
+      <div className="py-3">
         <div className="flex items-center gap-3">
           <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-brand text-white shadow-sm">
             <Icon className="h-5 w-5" />
           </span>
-          <h3 className="font-heading text-lg font-bold">{s.title}</h3>
+          <h3 className="font-serif text-3xl font-normal">{s.title}</h3>
         </div>
         <p className="mt-3 text-sm text-muted-foreground">{s.text}</p>
         <ul className="mt-4 space-y-1.5 text-sm">
@@ -185,7 +185,7 @@ function ServicesPage() {
               <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
                 Category A
               </div>
-              <h2 className="mt-2 text-3xl md:text-4xl font-heading font-bold">IT & AI Services</h2>
+              <h2 className="mt-2 text-4xl md:text-6xl font-serif font-normal">IT & AI Services</h2>
             </div>
             <Link
               to="/contact"
@@ -194,7 +194,7 @@ function ServicesPage() {
               Request a consultation <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-10">
             {it.map((s) => (
               <ServiceCard key={s.title} s={s} />
             ))}
@@ -209,7 +209,7 @@ function ServicesPage() {
               <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
                 Category B
               </div>
-              <h2 className="mt-2 text-3xl md:text-4xl font-heading font-bold">
+              <h2 className="mt-2 text-4xl md:text-6xl font-serif font-normal">
                 Data Center & Infrastructure
               </h2>
             </div>
@@ -220,7 +220,7 @@ function ServicesPage() {
               Request a consultation <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-10">
             {dc.map((s) => (
               <ServiceCard key={s.title} s={s} />
             ))}
