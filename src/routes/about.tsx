@@ -53,9 +53,9 @@ function AboutPage() {
       />
 
       {/* Story */}
-      <section className="py-12 lg:py-16">
+      <section className="py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-          <div className="rounded-xl overflow-hidden shadow-sm">
+          <div className="overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80"
               alt="Modern workplace"
@@ -67,7 +67,7 @@ function AboutPage() {
             <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
               Our Story
             </div>
-            <h2 className="mt-3 text-3xl md:text-5xl font-heading font-bold">
+            <h2 className="mt-3 text-4xl md:text-6xl font-serif font-normal">
               From Caledonia, for the world's data centers.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
@@ -106,7 +106,7 @@ function AboutPage() {
       </section>
 
       {/* Mission / Vision */}
-      <section className="py-12 lg:py-16">
+      <section className="py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8">
           <div className="rounded-xl p-8 bg-card border border-border shadow-sm">
             <Target className="h-8 w-8 text-[color:var(--brand-deep)]" />
@@ -128,7 +128,7 @@ function AboutPage() {
       </section>
 
       {/* Strengths */}
-      <section className="py-12 lg:py-16 bg-secondary">
+      <section className="py-16 lg:py-24 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-center">
             Why teams choose SDS
