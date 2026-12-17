@@ -118,13 +118,13 @@ function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Let's Talk About Your Infrastructure Needs"
-        description="Tell us about your project. Our Caledonia team will respond within one business day."
+        description="Tell us about your project. Connect with our Caledonia team to discuss your requirements."
         image="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1920&q=80"
       />
 
-      <section className="py-20">
+      <section className="py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-5 gap-10">
-          <div className="lg:col-span-3 rounded-3xl bg-card border border-border p-8 md:p-10 shadow-brand">
+          <div className="lg:col-span-3 rounded-xl bg-card border border-border p-5 sm:p-8 shadow-sm">
             <h2 className="text-2xl md:text-3xl font-heading font-bold">Send us a message</h2>
             <p className="mt-2 text-sm text-muted-foreground">
               All fields marked with <span className="text-destructive">*</span> are required.
@@ -250,7 +250,7 @@ function ContactPage() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="mt-2 inline-flex justify-center items-center gap-2 px-6 py-3 rounded-full bg-gradient-brand text-white font-semibold shadow-brand hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-70"
+                className="mt-2 inline-flex justify-center items-center gap-2 px-6 py-3 rounded-md bg-[color:var(--brand-deep)] text-white font-semibold shadow-sm hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-70"
               >
                 {isSubmitting ? "Sending..." : "Send message"} <ArrowRight className="h-4 w-4" />
               </button>
@@ -258,7 +258,7 @@ function ContactPage() {
           </div>
 
           <div className="lg:col-span-2 space-y-6">
-            <div className="rounded-3xl bg-[color:var(--navy)] text-white p-8 shadow-brand">
+            <div className="rounded-xl bg-[color:var(--navy)] text-white p-8 shadow-sm">
               <img
                 src={logo}
                 alt="SDS Consulting Services"
@@ -306,7 +306,7 @@ function ContactPage() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-3xl overflow-hidden border border-border img-hover-zoom">
+            <div className="rounded-xl overflow-hidden border border-border img-hover-zoom">
               <img
                 src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80"
                 alt="SDS Consulting Services office location"
@@ -314,7 +314,7 @@ function ContactPage() {
                 loading="lazy"
               />
             </div>
-            <div className="rounded-3xl bg-card border border-border p-6">
+            <div className="rounded-xl bg-card border border-border p-6">
               <h3 className="font-heading font-bold">Caledonia Headquarters</h3>
               <p className="mt-2 text-sm text-muted-foreground">
                 Our Caledonia office supports SDS Consulting Services operations, recruiting, and
