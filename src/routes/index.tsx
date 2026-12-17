@@ -31,7 +31,7 @@ function Index() {
           <div className="rounded-xl overflow-hidden bg-slate-200">
             <img
               src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80"
-              alt="Modern AI data center infrastructure"
+              alt="Technology hardware and circuitry"
               className="aspect-[5/4] w-full object-cover"
               loading="lazy"
             />
@@ -40,7 +40,7 @@ function Index() {
             <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
               Why SDS
             </div>
-            <h2 className="mt-3 text-3xl md:text-5xl font-heading font-bold">
+            <h2 className="mt-3 text-4xl md:text-6xl font-serif font-normal tracking-tight">
               Built for <span className="text-blue-700">enterprise operations</span>.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
@@ -68,7 +68,7 @@ function Index() {
 
       <section className="bg-white py-16 lg:py-20">
         <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-2">
-          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-9">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-10">
             <p className="text-xs font-bold uppercase tracking-widest text-blue-700">For businesses</p>
             <h2 className="mt-3 text-2xl font-bold text-slate-900">Build your technical workforce.</h2>
             <p className="mt-3 text-slate-600">Discuss your staffing, infrastructure and technology requirements with our team.</p>
