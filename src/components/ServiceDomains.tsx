@@ -48,7 +48,7 @@ export function ServiceDomains() {
             What we do
           </div>
           <h2 className="mt-4 text-3xl md:text-5xl font-heading font-bold">
-            Our <span className="text-blue-700">Core Capabilities</span>
+            Expertise across <span className="text-[color:var(--brand-deep)]">the technology stack.</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
             From AI infrastructure to physical rack & stack — one partner for every layer of the
@@ -56,10 +56,10 @@ export function ServiceDomains() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+        <div className="mt-10 grid gap-5 lg:grid-cols-[1fr_1.15fr]">
           {/* IT & AI */}
-          <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-sm">
-            <div className="h-56 bg-slate-200">
+          <div className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
+            <div className="h-48 bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1591808216268-ce0b82787efe?auto=format&fit=crop&w=1400&q=80"
                 alt="AI infrastructure and GPU clusters"
@@ -77,7 +77,7 @@ export function ServiceDomains() {
                   const Icon = s.icon;
                   return (
                     <li key={s.title} className="flex gap-3">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-800">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-[color:var(--brand-deep)]">
                         <Icon className="h-5 w-5" />
                       </span>
                       <div>
@@ -99,8 +99,8 @@ export function ServiceDomains() {
           </div>
 
           {/* DC & Infra */}
-          <div className="relative rounded-2xl overflow-hidden border border-border bg-card shadow-sm">
-            <div className="h-56 bg-slate-200">
+          <div className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
+            <div className="h-48 bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80"
                 alt="Data center technicians working on server racks"
@@ -120,7 +120,7 @@ export function ServiceDomains() {
                   const Icon = s.icon;
                   return (
                     <li key={s.title} className="flex gap-3">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-800">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-[color:var(--brand-deep)]">
                         <Icon className="h-5 w-5" />
                       </span>
                       <div>
