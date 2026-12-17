@@ -122,9 +122,9 @@ function ContactPage() {
         image="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1920&q=80"
       />
 
-      <section className="py-12 lg:py-16">
+      <section className="py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-5 gap-10">
-          <div className="lg:col-span-3 rounded-xl bg-card border border-border p-5 sm:p-8 shadow-sm">
+          <div className="lg:col-span-3 bg-white border-t-2 border-[color:var(--brand-deep)] p-5 sm:p-10">
             <h2 className="text-2xl md:text-3xl font-heading font-bold">Send us a message</h2>
             <p className="mt-2 text-sm text-muted-foreground">
               All fields marked with <span className="text-destructive">*</span> are required.
@@ -309,7 +309,7 @@ function ContactPage() {
             <div className="rounded-xl overflow-hidden border border-border img-hover-zoom">
               <img
                 src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80"
-                alt="SDS Consulting Services office location"
+                alt="Illustrative city skyline"
                 className="h-64 w-full object-cover"
                 loading="lazy"
               />
