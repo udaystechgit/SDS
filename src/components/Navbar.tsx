@@ -12,12 +12,12 @@ const links = [
   { to: "/contact", label: "Contact" },
 ] as const;
 
-export function Navbar() {
+export function Navbar({ immersive = false }: { immersive?: boolean }) {
   const [open, setOpen] = useState(false);
 
   return (
     <header
-      className="fixed top-0 inset-x-0 z-50 border-b border-slate-200 bg-white text-slate-900 shadow-sm"
+      className={immersive ? "fixed top-3 inset-x-3 sm:inset-x-6 z-50 rounded-xl border border-white/30 bg-white/95 backdrop-blur-md text-slate-900 shadow-lg" : "fixed top-0 inset-x-0 z-50 border-b border-slate-200 bg-white text-slate-900 shadow-sm"}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex min-w-0 items-center gap-3 group">
