@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { Mail, Phone, MapPin, Clock, ArrowRight, CheckCircle2 } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import logo from "@/assets/brand/sds-logo-v2.png";
 import {
   contactSubmissionSchema,
   submitContactInquiryFn,
