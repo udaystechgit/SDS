@@ -10,15 +10,16 @@ interface PageHeroProps {
 
 export function PageHero({ eyebrow, title, description, image, showLogo }: PageHeroProps) {
   return (
-    <section className="border-b border-slate-200 bg-white text-slate-900">
-      <div className={`mx-auto grid max-w-7xl items-center gap-8 px-5 py-10 sm:px-8 lg:py-14 ${image ? "lg:grid-cols-[1.15fr_1fr]" : ""}`}>
-        <div className="min-w-0 max-w-3xl">
-          {showLogo && <img src={logo} alt="SDS Consulting Services" className="mb-5 h-auto w-32 object-contain"/>}
-          {eyebrow && <p className="text-xs font-bold uppercase tracking-widest text-[color:var(--brand-deep)]">{eyebrow}</p>}
-          <h1 className="mt-3 font-heading text-3xl font-bold leading-tight tracking-tight text-[color:var(--brand-deep)] sm:text-4xl lg:text-5xl">{title}</h1>
-          {description && <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">{description}</p>}
+    <section className="relative isolate overflow-hidden bg-[color:var(--navy)] text-white">
+      {image && <img src={image} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>}
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#080f1d]/95 via-[#080f1d]/85 to-[#0a1e45]/55"/>
+      <div className="mx-auto max-w-7xl px-6 py-14 sm:px-10 lg:px-12 lg:py-24">
+        <div className="max-w-4xl">
+          {showLogo && <div className="mb-6 inline-flex rounded-md bg-white p-3"><img src={logo} alt="SDS Consulting Services" className="h-auto w-28 object-contain"/></div>}
+          {eyebrow && <p className="text-xs font-semibold uppercase tracking-[0.22em] text-sky-200">{eyebrow}</p>}
+          <h1 className="mt-4 font-serif text-4xl font-normal leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">{title}</h1>
+          {description && <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-100 sm:text-lg">{description}</p>}
         </div>
-        {image && <div className="overflow-hidden rounded-lg bg-slate-100"><img src={image} alt="" className="aspect-[16/9] w-full object-cover"/></div>}
       </div>
     </section>
   );
