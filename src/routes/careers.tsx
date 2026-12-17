@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { Briefcase, Heart, GraduationCap, Globe, ArrowRight } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import logo from "@/assets/brand/sds-logo-v2.png";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { buildSeoMeta } from "@/lib/seo";
 import { getPublishedJobRequirements, readJobRequirements, type JobRequirement } from "@/lib/jobs";
