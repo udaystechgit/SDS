@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { COMPANY_PHONE_DISPLAY, COMPANY_PHONE_TEL } from "@/lib/company";
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import logo from "@/assets/brand/sds-logo-v2.png";
 
 const links = [
   { to: "/", label: "Home" },
@@ -24,7 +24,7 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
           <img
             src={logo}
             alt="SDS Consulting Services"
-            className="h-12 w-14 object-contain sm:h-14 sm:w-16 md:h-16 md:w-[4.5rem]"
+            className="h-14 w-24 object-contain sm:h-16 sm:w-28"
           />
           <div className="hidden sm:flex flex-col leading-tight">
             <span className="font-heading font-bold text-base md:text-lg text-inherit">
