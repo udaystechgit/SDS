@@ -256,7 +256,7 @@ function CareersPage() {
         showLogo
       />
 
-      <section className="py-20">
+      <section className="py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-heading font-bold">Why work with us</h2>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -265,7 +265,7 @@ function CareersPage() {
               return (
                 <div
                   key={w.t}
-                  className="rounded-2xl p-6 bg-card border border-border hover:shadow-brand transition-shadow"
+                  className="rounded-2xl p-6 bg-card border border-border hover:shadow-sm transition-shadow"
                 >
                   <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-brand text-white">
                     <Icon className="h-5 w-5" />
@@ -279,7 +279,7 @@ function CareersPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-secondary">
+      <section className="py-12 lg:py-16 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-heading font-bold">Open roles</h2>
 
@@ -328,7 +328,7 @@ function CareersPage() {
               {filteredPublishedRoles.map((r) => (
                 <div
                   key={r.id}
-                  className="group flex items-center justify-between gap-4 rounded-2xl bg-card border border-border p-5 hover:shadow-brand transition-shadow"
+                  className="group flex items-center justify-between gap-4 rounded-2xl bg-card border border-border p-5 hover:shadow-sm transition-shadow"
                 >
                   <div>
                     <div className="font-heading font-bold">{r.jobTitle}</div>
@@ -350,9 +350,9 @@ function CareersPage() {
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-          <div className="img-hover-zoom rounded-3xl overflow-hidden shadow-brand">
+          <div className="rounded-xl overflow-hidden shadow-sm">
             <img
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80"
               alt="SDS team culture"
@@ -375,9 +375,9 @@ function CareersPage() {
         </div>
       </section>
 
-      <section id="apply" className="py-20 bg-secondary">
+      <section id="apply" className="py-12 lg:py-16 bg-secondary">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl bg-card border border-border p-8 md:p-10 shadow-brand">
+          <div className="rounded-xl bg-card border border-border p-5 sm:p-8 shadow-sm">
             <div className="flex items-center gap-4 mb-6">
               <img src={logo} alt="SDS Consulting Services" className="h-16 w-20 object-contain" />
               <div>
@@ -454,7 +454,7 @@ function CareersPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting || !selectedRole}
-                  className="mt-2 inline-flex justify-center items-center gap-2 px-6 py-3 rounded-full bg-gradient-brand text-white font-semibold shadow-brand hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="mt-2 inline-flex justify-center items-center gap-2 px-6 py-3 rounded-md bg-[color:var(--brand-deep)] text-white font-semibold shadow-sm hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {isSubmitting ? "Submitting application..." : "Submit application"}
                   {!isSubmitting ? <ArrowRight className="h-4 w-4" /> : null}
