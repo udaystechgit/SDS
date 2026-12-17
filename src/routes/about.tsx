@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Target, Eye, Award, Shield, Zap, Heart } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import logo from "@/assets/brand/sds-logo-v2.png";
 import { buildSeoMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/about")({
