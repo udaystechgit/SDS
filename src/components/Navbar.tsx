@@ -17,7 +17,7 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
 
   return (
     <header
-      className={immersive ? "fixed top-3 inset-x-3 sm:inset-x-6 z-50 rounded-xl border border-white/30 bg-white/95 backdrop-blur-md text-slate-900 shadow-lg" : "fixed top-0 inset-x-0 z-50 border-b border-slate-200 bg-white text-slate-900 shadow-sm"}
+      className={immersive ? "fixed top-3 inset-x-3 sm:inset-x-6 z-50 rounded-lg border border-white/15 bg-[#07101f]/95 backdrop-blur-md text-white" : "fixed top-0 inset-x-0 z-50 border-b border-slate-200 bg-white text-slate-900 shadow-sm"}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex min-w-0 items-center gap-3 group">
@@ -27,10 +27,10 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
             className="h-12 w-14 object-contain sm:h-14 sm:w-16 md:h-16 md:w-[4.5rem]"
           />
           <div className="hidden sm:flex flex-col leading-tight">
-            <span className="font-heading font-bold text-base md:text-lg text-[color:var(--brand-deep)]">
+            <span className="font-heading font-bold text-base md:text-lg text-inherit">
               SDS Consulting Services
             </span>
-            <span className="text-[10px] md:text-xs text-muted-foreground tracking-wide uppercase">
+            <span className="text-[10px] md:text-xs opacity-80 tracking-wide uppercase">
               AI Data Center Experts
             </span>
           </div>
@@ -42,8 +42,8 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
               key={l.to}
               to={l.to}
               activeOptions={{ exact: l.to === "/" }}
-              activeProps={{ className: "text-[color:var(--brand-deep)] bg-secondary" }}
-              className="px-4 py-2 rounded-md text-sm font-medium text-foreground/80 hover:text-[color:var(--brand-deep)] hover:bg-secondary transition-colors"
+              activeProps={{ className: immersive ? "text-sky-300" : "text-[color:var(--brand-deep)] bg-secondary" }}
+              className={immersive ? "px-4 py-2 text-sm font-medium text-white hover:text-sky-300 transition-colors" : "px-4 py-2 rounded-md text-sm font-medium text-foreground/80 hover:bg-secondary transition-colors"}
             >
               {l.label}
             </Link>
@@ -73,7 +73,7 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
       </div>
 
       {open && (
-        <div id="mobile-navigation" className="xl:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white border-t border-border">
+        <div id="mobile-navigation" className="xl:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white text-slate-900 border-t border-border">
           <div className="px-4 py-3 flex flex-col gap-1">
             {links.map((l) => (
               <Link
