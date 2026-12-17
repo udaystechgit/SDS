@@ -23,13 +23,11 @@ export function Hero() {
           </div>
           <Link to="/careers" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-800 hover:underline">Looking for your next opportunity? View careers <ArrowRight className="h-4 w-4 shrink-0"/></Link>
         </div>
-        <div className="grid min-w-0 grid-cols-2 gap-3">
-          <div className="col-span-2 overflow-hidden rounded-xl bg-[color:var(--navy)]">
-          <img src={heroFallback} alt="AI data center infrastructure" className="aspect-[16/10] w-full object-cover" fetchPriority="high"/>
+        <div className="min-w-0">
+          <div className="overflow-hidden rounded-lg bg-[color:var(--navy)]">
+          <img src={heroFallback} alt="AI data center infrastructure" className="aspect-[5/4] w-full object-cover" fetchPriority="high"/>
           <div className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 text-white"><span className="text-sm font-semibold">Infrastructure built around people</span><span className="text-xs text-sky-200">SDS Consulting Services</span></div>
           </div>
-          <Link to="/services" hash="data-center" className="flex min-h-28 flex-col justify-between rounded-xl bg-[color:var(--navy)] p-4 text-white sm:p-5"><Server className="h-6 w-6"/><span className="flex items-center justify-between gap-2 text-sm font-semibold">Infrastructure <ArrowRight className="h-4 w-4 shrink-0"/></span></Link>
-          <Link to="/careers" className="flex min-h-28 flex-col justify-between rounded-xl border border-slate-200 bg-slate-50 p-4 text-[color:var(--brand-deep)] sm:p-5"><BriefcaseBusiness className="h-6 w-6"/><span className="flex items-center justify-between gap-2 text-sm font-semibold">Explore careers <ArrowRight className="h-4 w-4 shrink-0"/></span></Link>
         </div>
       </div>
       <div className="border-y border-slate-200 bg-slate-50">
