@@ -270,3 +270,15 @@ div:has(> #post-requirements-section) {
     transform: none !important;
   }
 }
+
+/* Keyboard accessibility and motion preferences */
+@layer base {
+  :where(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid var(--brand-bright);
+    outline-offset: 3px;
+  }
+  html { scroll-padding-top: 6rem; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
