@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import logo from "@/assets/brand/sds-logo-v2.png";
 import {
   COMPANY_ADDRESS,
   COMPANY_EMAIL,
