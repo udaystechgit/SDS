@@ -127,13 +127,13 @@ const dc: Service[] = [
 function ServiceCard({ s }: { s: Service }) {
   const Icon = s.icon;
   return (
-    <article className="group rounded-3xl overflow-hidden border border-border bg-card shadow-sm hover:shadow-brand transition-shadow">
-      <div className="img-hover-zoom h-48">
+    <article className="group rounded-xl overflow-hidden border border-border bg-card shadow-sm hover:shadow-sm transition-shadow">
+      <div className="h-48">
         <img src={s.image} alt={s.title} className="h-full w-full object-cover" loading="lazy" />
       </div>
       <div className="p-6">
         <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-brand text-white shadow-brand">
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-brand text-white shadow-sm">
             <Icon className="h-5 w-5" />
           </span>
           <h3 className="font-heading text-lg font-bold">{s.title}</h3>
@@ -178,7 +178,7 @@ function ServicesPage() {
         image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1920&q=80"
       />
 
-      <section id="it-ai" className="py-20">
+      <section id="it-ai" className="py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
@@ -202,7 +202,7 @@ function ServicesPage() {
         </div>
       </section>
 
-      <section id="data-center" className="py-20 bg-secondary">
+      <section id="data-center" className="py-12 lg:py-16 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
