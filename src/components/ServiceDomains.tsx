@@ -36,7 +36,7 @@ const dcServices = [
   },
   { icon: Cable, title: "Network Cabling", text: "Copper, fiber, structured cabling at scale." },
   { icon: Snowflake, title: "Power & Cooling", text: "PDU, UPS, CRAC, hot/cold aisle expertise." },
-  { icon: Wrench, title: "Remote Hands", text: "On-demand smart hands, 24/7 globally." },
+  { icon: Wrench, title: "Remote Hands", text: "On-demand smart hands, for infrastructure operations." },
 ];
 
 export function ServiceDomains() {
@@ -47,7 +47,7 @@ export function ServiceDomains() {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-[color:var(--brand-bright)]/10 text-[color:var(--brand-deep)]">
             What we do
           </div>
-          <h2 className="mt-4 text-3xl md:text-5xl font-heading font-bold">
+          <h2 className="mt-4 text-4xl md:text-6xl font-serif font-normal tracking-tight">
             Expertise across <span className="text-[color:var(--brand-deep)]">the technology stack.</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
@@ -56,14 +56,14 @@ export function ServiceDomains() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-[1fr_1.15fr]">
+        <div className="mt-10 grid gap-5 lg:grid-cols-2">
           {/* IT & AI */}
           <div className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
-            <div className="h-48 bg-slate-200">
+            <div className="aspect-[16/8] overflow-hidden bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1591808216268-ce0b82787efe?auto=format&fit=crop&w=1400&q=80"
                 alt="AI infrastructure and GPU clusters"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
                 loading="lazy"
               />
             </div>
@@ -100,11 +100,11 @@ export function ServiceDomains() {
 
           {/* DC & Infra */}
           <div className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
-            <div className="h-48 bg-slate-200">
+            <div className="aspect-[16/8] overflow-hidden bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80"
                 alt="Data center technicians working on server racks"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
                 loading="lazy"
               />
             </div>
