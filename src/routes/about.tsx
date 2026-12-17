@@ -21,46 +21,23 @@ export const Route = createFileRoute("/about")({
 const strengths = [
   {
     icon: Shield,
-    title: "Trusted by Enterprises",
-    text: "Hyperscalers and Fortune 500 operators rely on SDS.",
+    title: "Enterprise focus",
+    text: "Supporting enterprise infrastructure and technology requirements.",
   },
   {
     icon: Zap,
     title: "Rapid Mobilization",
-    text: "Teams on-site in 48 hours across North America.",
+    text: "Workforce planning aligned with project needs.",
   },
   {
     icon: Award,
-    title: "Certified Talent",
-    text: "BICSI, CCNA, CompTIA, NVIDIA-certified technicians.",
+    title: "Technical talent",
+    text: "Skills aligned with technical role requirements.",
   },
   {
     icon: Heart,
     title: "People-first Culture",
     text: "We invest in our staff so they invest in your uptime.",
-  },
-];
-
-const team = [
-  {
-    name: "Daniel R.",
-    role: "CEO & Founder",
-    img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
-  },
-  {
-    name: "Priya S.",
-    role: "VP, Infrastructure",
-    img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80",
-  },
-  {
-    name: "Marcus L.",
-    role: "Director, NOC",
-    img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
-  },
-  {
-    name: "Elena K.",
-    role: "Head of Talent",
-    img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80",
   },
 ];
 
@@ -76,12 +53,12 @@ function AboutPage() {
       />
 
       {/* Story */}
-      <section className="py-20">
+      <section className="py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-          <div className="img-hover-zoom rounded-3xl overflow-hidden shadow-brand">
+          <div className="rounded-xl overflow-hidden shadow-sm">
             <img
               src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80"
-              alt="SDS team at work"
+              alt="Modern workplace"
               className="h-full w-full object-cover"
               loading="lazy"
             />
@@ -94,10 +71,7 @@ function AboutPage() {
               From Caledonia, for the world's data centers.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
-              SDS was founded by veteran data center engineers who saw a gap between traditional
-              staffing firms and the specialized, fast-moving needs of AI infrastructure. Today we
-              deploy hundreds of technicians across North America and partner with global operators
-              to keep AI online — 24/7.
+              SDS Consulting Services connects technical professionals with infrastructure and enterprise technology projects. Our focus is workforce support, deployment and operational services.
             </p>
           </div>
         </div>
@@ -108,7 +82,7 @@ function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 items-center">
           <div className="flex justify-center">
             <div className="relative">
-              <div className="absolute inset-0 rounded-3xl bg-[color:var(--brand-bright)]/20 blur-2xl" />
+              <div className="absolute inset-0 rounded-xl bg-[color:var(--brand-bright)]/20 blur-2xl" />
               <img
                 src={logo}
                 alt="SDS Consulting Services logo"
@@ -132,9 +106,9 @@ function AboutPage() {
       </section>
 
       {/* Mission / Vision */}
-      <section className="py-20">
+      <section className="py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8">
-          <div className="rounded-3xl p-8 bg-card border border-border shadow-sm">
+          <div className="rounded-xl p-8 bg-card border border-border shadow-sm">
             <Target className="h-8 w-8 text-[color:var(--brand-deep)]" />
             <h3 className="mt-4 text-2xl font-heading font-bold">Mission</h3>
             <p className="mt-3 text-muted-foreground">
@@ -142,7 +116,7 @@ function AboutPage() {
               workforce on the planet.
             </p>
           </div>
-          <div className="rounded-3xl p-8 bg-gradient-brand text-white shadow-brand">
+          <div className="rounded-xl p-8 bg-gradient-brand text-white shadow-sm">
             <Eye className="h-8 w-8" />
             <h3 className="mt-4 text-2xl font-heading font-bold">Vision</h3>
             <p className="mt-3 text-white/85">
@@ -154,7 +128,7 @@ function AboutPage() {
       </section>
 
       {/* Strengths */}
-      <section className="py-20 bg-secondary">
+      <section className="py-12 lg:py-16 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-center">
             Why teams choose SDS
@@ -173,55 +147,6 @@ function AboutPage() {
               );
             })}
           </div>
-        </div>
-      </section>
-
-      {/* Team */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-heading font-bold text-center">Leadership</h2>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {team.map((m) => (
-              <div
-                key={m.name}
-                className="rounded-2xl overflow-hidden border border-border bg-card"
-              >
-                <div className="img-hover-zoom aspect-[4/5]">
-                  <img
-                    src={m.img}
-                    alt={m.name}
-                    className="h-full w-full object-cover"
-                    loading="lazy"
-                  />
-                </div>
-                <div className="p-4">
-                  <div className="font-heading font-bold">{m.name}</div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-wider">
-                    {m.role}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="py-16 bg-[color:var(--navy)] text-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-          {[
-            { v: "500+", l: "Technicians" },
-            { v: "120+", l: "Data Centers" },
-            { v: "24/7", l: "Global NOC" },
-            { v: "99.99%", l: "Uptime" },
-          ].map((s) => (
-            <div key={s.l}>
-              <div className="text-4xl md:text-5xl font-heading font-bold text-gradient-brand bg-[linear-gradient(135deg,#9ECBFF,#1DA1F2)]">
-                {s.v}
-              </div>
-              <div className="mt-1 text-xs uppercase tracking-widest text-white/70">{s.l}</div>
-            </div>
-          ))}
         </div>
       </section>
 
