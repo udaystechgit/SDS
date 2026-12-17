@@ -256,7 +256,7 @@ function CareersPage() {
         showLogo
       />
 
-      <section className="py-12 lg:py-16">
+      <section className="py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-heading font-bold">Why work with us</h2>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -279,7 +279,7 @@ function CareersPage() {
         </div>
       </section>
 
-      <section className="py-12 lg:py-16 bg-secondary">
+      <section className="py-16 lg:py-24 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-heading font-bold">Open roles</h2>
 
@@ -328,7 +328,7 @@ function CareersPage() {
               {filteredPublishedRoles.map((r) => (
                 <div
                   key={r.id}
-                  className="group flex items-center justify-between gap-4 rounded-2xl bg-card border border-border p-5 hover:shadow-sm transition-shadow"
+                  className="group flex items-center justify-between gap-4 border-b border-slate-300 bg-white py-6 transition-colors hover:bg-slate-50"
                 >
                   <div>
                     <div className="font-heading font-bold">{r.jobTitle}</div>
@@ -350,9 +350,9 @@ function CareersPage() {
         </div>
       </section>
 
-      <section className="py-12 lg:py-16">
+      <section className="py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-          <div className="rounded-xl overflow-hidden shadow-sm">
+          <div className="overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80"
               alt="SDS team culture"
@@ -364,7 +364,7 @@ function CareersPage() {
             <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">
               Our Culture
             </div>
-            <h2 className="mt-3 text-3xl md:text-5xl font-heading font-bold">
+            <h2 className="mt-3 text-4xl md:text-6xl font-serif font-normal">
               A team that has each other's back.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
@@ -375,9 +375,9 @@ function CareersPage() {
         </div>
       </section>
 
-      <section id="apply" className="py-12 lg:py-16 bg-secondary">
+      <section id="apply" className="py-16 lg:py-24 bg-secondary">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-xl bg-card border border-border p-5 sm:p-8 shadow-sm">
+          <div className="bg-white border-t-2 border-[color:var(--brand-deep)] p-5 sm:p-10">
             <div className="flex items-center gap-4 mb-6">
               <img src={logo} alt="SDS Consulting Services" className="h-16 w-20 object-contain" />
               <div>
