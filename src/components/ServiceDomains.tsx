@@ -56,10 +56,10 @@ export function ServiceDomains() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-2">
+        <div className="mt-14 grid gap-16 lg:gap-24">
           {/* IT & AI */}
-          <div className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
-            <div className="aspect-[16/8] overflow-hidden bg-slate-200">
+          <div className="group grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
+            <div className="aspect-[4/3] overflow-hidden rounded-sm bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1591808216268-ce0b82787efe?auto=format&fit=crop&w=1400&q=80"
                 alt="AI infrastructure and GPU clusters"
@@ -67,9 +67,9 @@ export function ServiceDomains() {
                 loading="lazy"
               />
             </div>
-            <div className="p-5 sm:p-8">
+            <div className="py-3">
               <div className="text-xs font-bold uppercase tracking-wider text-blue-700">
-                Technology solutions
+                01 / Technology solutions
               </div>
               <h3 className="mt-2 text-2xl md:text-3xl font-heading font-bold">IT & AI Services</h3>
               <ul className="mt-6 grid sm:grid-cols-2 gap-4">
@@ -99,8 +99,8 @@ export function ServiceDomains() {
           </div>
 
           {/* DC & Infra */}
-          <div className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
-            <div className="aspect-[16/8] overflow-hidden bg-slate-200">
+          <div className="group grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
+            <div className="lg:order-2 aspect-[4/3] overflow-hidden rounded-sm bg-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80"
                 alt="Data center technicians working on server racks"
@@ -108,9 +108,9 @@ export function ServiceDomains() {
                 loading="lazy"
               />
             </div>
-            <div className="p-5 sm:p-8">
+            <div className="py-3">
               <div className="text-xs font-bold uppercase tracking-wider text-blue-700">
-                Infrastructure & workforce
+                02 / Infrastructure & workforce
               </div>
               <h3 className="mt-2 text-2xl md:text-3xl font-heading font-bold">
                 Data Center & Infrastructure
