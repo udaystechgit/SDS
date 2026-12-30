@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Target, Eye, Award, Shield, Zap, Heart } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-header.webp";
+import { BrandWordmark } from "@/components/BrandWordmark";
 import heroPhoto from "@/assets/hero-data-center.webp";
 import teamPhoto from "@/assets/technical-team.webp";
 import { buildSeoMeta } from "@/lib/seo";
@@ -11,9 +11,9 @@ import { buildSeoMeta } from "@/lib/seo";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "About SDS Consulting Services | AI Infrastructure & Data Center Experts",
+      title: "About SDS Consulting | AI Infrastructure & Data Center Experts",
       description:
-        "Learn about SDS Consulting Services, a Wisconsin-based AI data center staffing and infrastructure support company focused on reliable, scalable, and enterprise-ready solutions.",
+        "Learn about SDS Consulting, a Wisconsin-based AI data center staffing and infrastructure support company focused on reliable, scalable, and enterprise-ready solutions.",
       path: "/about",
     }),
   }),
@@ -49,7 +49,7 @@ function AboutPage() {
       <PageHero
         eyebrow="About SDS"
         title="Built for the Future of AI Infrastructure"
-        description="Based in Caledonia, Wisconsin, SDS Consulting Services blends elite consulting rigor with hands-on data center expertise."
+        description="Based in Caledonia, Wisconsin, SDS Consulting blends elite consulting rigor with hands-on data center expertise."
         image={heroPhoto}
         showLogo
       />
@@ -73,7 +73,7 @@ function AboutPage() {
               From Caledonia, for the world's data centers.
             </h2>
             <p className="mt-5 text-muted-foreground leading-relaxed">
-              SDS Consulting Services connects technical professionals with infrastructure and enterprise technology projects. Our focus is workforce support, deployment and operational services.
+              SDS Consulting connects technical professionals with infrastructure and enterprise technology projects. Our focus is workforce support, deployment and operational services.
             </p>
           </div>
         </div>
@@ -83,14 +83,7 @@ function AboutPage() {
       <section className="py-16 bg-secondary">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 items-center">
           <div className="flex justify-center">
-            <div className="relative">
-              <div className="absolute inset-0 rounded-xl bg-[color:var(--brand-bright)]/20 blur-2xl" />
-              <img
-                src={logo}
-                alt="SDS Consulting Services logo"
-                className="relative h-auto w-64 object-contain drop-shadow-[0_22px_34px_rgba(11,61,145,0.22)]"
-              />
-            </div>
+            <div className="w-full max-w-xs bg-[#06101c] px-6 py-9"><BrandWordmark /></div>
           </div>
           <div className="md:col-span-2">
             <div className="text-xs font-bold uppercase tracking-wider text-[color:var(--brand-bright)]">

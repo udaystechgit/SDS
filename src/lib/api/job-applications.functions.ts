@@ -128,12 +128,12 @@ function candidateEmailHtml(fullName: string, jobTitle: string) {
     <div style="margin:0;padding:32px 16px;background:#f4f8ff;font-family:Arial,sans-serif;color:#172033;">
       <div style="max-width:620px;margin:0 auto;background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;overflow:hidden;">
         <div style="padding:26px 30px;background:linear-gradient(135deg,#0B3D91,#1DA1F2);color:#ffffff;">
-          <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9;">SDS Consulting Services</div>
+          <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9;">SDS Consulting</div>
           <h1 style="margin:8px 0 0;font-size:25px;line-height:1.25;">Application received</h1>
         </div>
         <div style="padding:30px;">
           <p style="margin:0 0 18px;font-size:16px;line-height:1.65;">Hello ${safeName},</p>
-          <p style="margin:0 0 18px;font-size:16px;line-height:1.65;">Thank you for applying for the <strong>${safeJobTitle}</strong> position with SDS Consulting Services. We have received your application and résumé successfully.</p>
+          <p style="margin:0 0 18px;font-size:16px;line-height:1.65;">Thank you for applying for the <strong>${safeJobTitle}</strong> position with SDS Consulting. We have received your application and résumé successfully.</p>
           <p style="margin:0 0 18px;font-size:16px;line-height:1.65;">Our team will review your qualifications. If your background matches the role requirements, an SDS team member will contact you regarding next steps.</p>
           <div style="margin:24px 0;padding:18px;background:#f7faff;border-radius:12px;border:1px solid #dcecff;">
             <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:#64748b;">Position</div>
@@ -142,7 +142,7 @@ function candidateEmailHtml(fullName: string, jobTitle: string) {
           <p style="margin:0;font-size:14px;line-height:1.65;color:#64748b;">Please do not send sensitive personal information by email. If we need additional documents, our team will contact you directly.</p>
         </div>
         <div style="padding:20px 30px;background:#f8fafc;border-top:1px solid #e5e7eb;font-size:13px;line-height:1.6;color:#64748b;">
-          SDS Consulting Services LLC<br/>AI & Data Center Experts<br/>sdsconsultingservice.com
+          SDS Consulting LLC<br/>AI & Data Center Experts<br/>sdsconsultingservice.com
         </div>
       </div>
     </div>
@@ -264,7 +264,7 @@ export const submitJobApplicationFn = createServerFn({ method: "POST" })
 
     const candidateEmail = await sendResendEmail({
       to: data.email.toLowerCase(),
-      subject: `Application Received — ${job.job_title} | SDS Consulting Services`,
+      subject: `Application Received — ${job.job_title} | SDS Consulting`,
       html: candidateEmailHtml(data.fullName, job.job_title),
       replyTo: HR_EMAIL,
     });

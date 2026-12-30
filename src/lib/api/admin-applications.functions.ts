@@ -47,33 +47,33 @@ function candidateStatusContent(status: z.infer<typeof notifyableStatusSchema>, 
   switch (status) {
     case "shortlisted":
       return {
-        subject: `Application Update — ${jobTitle} | SDS Consulting Services`,
+        subject: `Application Update — ${jobTitle} | SDS Consulting`,
         heading: "You have been shortlisted",
         body: "Your application has been shortlisted for further consideration. Our recruitment team will contact you if additional information or next steps are required.",
       };
     case "interview":
       return {
-        subject: `Interview Stage — ${jobTitle} | SDS Consulting Services`,
+        subject: `Interview Stage — ${jobTitle} | SDS Consulting`,
         heading: "Your application has moved to the interview stage",
         body: "We would like to continue the conversation regarding this opportunity. An SDS team member will contact you separately with interview scheduling details.",
       };
     case "offered":
       return {
-        subject: `Application Update — ${jobTitle} | SDS Consulting Services`,
+        subject: `Application Update — ${jobTitle} | SDS Consulting`,
         heading: "Offer stage update",
         body: "Your application has progressed to the offer stage. An SDS representative will contact you directly with the applicable offer details and next steps.",
       };
     case "hired":
       return {
         subject: `Welcome to SDS — ${jobTitle}`,
-        heading: "Welcome to SDS Consulting Services",
+        heading: "Welcome to SDS Consulting",
         body: "We are pleased to confirm that your application has progressed to hired status. Our team will contact you with onboarding instructions and any documents required to complete the process.",
       };
     case "rejected":
       return {
-        subject: `Application Update — ${jobTitle} | SDS Consulting Services`,
+        subject: `Application Update — ${jobTitle} | SDS Consulting`,
         heading: "Update on your application",
-        body: "Thank you for the time and effort you invested in your application. After review, we will not be moving forward with your application for this position. We appreciate your interest in SDS Consulting Services and wish you success in your search.",
+        body: "Thank you for the time and effort you invested in your application. After review, we will not be moving forward with your application for this position. We appreciate your interest in SDS Consulting and wish you success in your search.",
       };
   }
 }
@@ -87,7 +87,7 @@ function candidateStatusEmailHtml(fullName: string, jobTitle: string, status: z.
     <div style="margin:0;padding:32px 16px;background:#f4f8ff;font-family:Arial,sans-serif;color:#172033;">
       <div style="max-width:620px;margin:0 auto;background:#ffffff;border:1px solid #e5e7eb;border-radius:18px;overflow:hidden;">
         <div style="padding:26px 30px;background:linear-gradient(135deg,#0B3D91,#1DA1F2);color:#ffffff;">
-          <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9;">SDS Consulting Services</div>
+          <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9;">SDS Consulting</div>
           <h1 style="margin:8px 0 0;font-size:25px;line-height:1.25;">${escapeHtml(content.heading)}</h1>
         </div>
         <div style="padding:30px;">
@@ -100,7 +100,7 @@ function candidateStatusEmailHtml(fullName: string, jobTitle: string, status: z.
           <p style="margin:0;font-size:14px;line-height:1.65;color:#64748b;">If you need to respond, simply reply to this email and your message will reach the SDS HR team.</p>
         </div>
         <div style="padding:20px 30px;background:#f8fafc;border-top:1px solid #e5e7eb;font-size:13px;line-height:1.6;color:#64748b;">
-          SDS Consulting Services LLC<br/>AI & Data Center Experts<br/>sdsconsultingservice.com
+          SDS Consulting LLC<br/>AI & Data Center Experts<br/>sdsconsultingservice.com
         </div>
       </div>
     </div>

@@ -2,7 +2,7 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
 import { LockKeyhole, Mail } from "lucide-react";
 
-import logo from "@/assets/brand/sds-logo-transparent.png";
+import { BrandWordmark } from "@/components/BrandWordmark";
 import { getHomeRouteForRole } from "@/lib/auth-roles";
 import { useAuth } from "@/lib/auth-context";
 
@@ -47,7 +47,7 @@ function LoginPage() {
           <div className="flex flex-col justify-between bg-[#0B3D91] px-6 py-8 text-white sm:px-8 lg:px-10">
             <div>
               <div>
-                <p className="font-heading text-xl font-bold">SDS Consulting Services</p>
+                <p className="font-heading text-xl font-bold">SDS Consulting</p>
                 <p className="text-xs text-white/75">Secure Portal Access</p>
               </div>
 
@@ -68,11 +68,7 @@ function LoginPage() {
 
           <div className="px-6 py-8 sm:px-8 lg:px-12 lg:py-14">
             <div className="mx-auto w-full max-w-md">
-              <img
-                src={logo}
-                alt="SDS Consulting Services"
-                className="mb-8 h-auto w-40 object-contain sm:w-48"
-              />
+              <div className="mb-8"><BrandWordmark light /></div>
               <div>
                 <p className="text-sm font-semibold uppercase tracking-wide text-[#1DA1F2]">
                   Account Login

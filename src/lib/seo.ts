@@ -1,6 +1,6 @@
 // Shared helper to build full SEO meta for a TanStack route.
 const OG_IMAGE = "/sds-og.jpg";
-const SITE_NAME = "SDS Consulting Services";
+const SITE_NAME = "SDS Consulting";
 
 export function buildSeoMeta(opts: {
   title: string;

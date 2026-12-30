@@ -22,7 +22,7 @@ export const Route = createFileRoute("/services")({
     meta: buildSeoMeta({
       title: "Services | AI, IT & Data Center Infrastructure Solutions | SDS Consulting",
       description:
-        "Explore SDS Consulting Services for IT and AI services, data center staffing, remote hands, cloud and DevOps support, network cabling, power and cooling, and 24/7 monitoring.",
+        "Explore SDS Consulting for IT and AI services, data center staffing, remote hands, cloud and DevOps support, network cabling, power and cooling, and 24/7 monitoring.",
       path: "/services",
     }),
   }),

@@ -83,9 +83,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "author", content: "SDS Consulting Services" },
+      { name: "author", content: "SDS Consulting" },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "SDS Consulting Services" },
+      { property: "og:site_name", content: "SDS Consulting" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

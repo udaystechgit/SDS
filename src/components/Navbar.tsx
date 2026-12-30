@@ -21,7 +21,7 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
       className={immersive ? "fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#06101c]/90 text-white backdrop-blur-xl" : "fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#06101c] text-white shadow-sm"}
     >
       <div className="mx-auto flex h-[72px] max-w-[1600px] items-center justify-between gap-3 px-5 sm:px-8 lg:h-[88px] lg:px-12">
-        <Link to="/" aria-label="SDS Consulting Services home" onClick={() => setOpen(false)} className="flex min-w-0 items-center focus-visible:outline-2 focus-visible:outline-sky-300"><BrandWordmark /></Link>
+        <Link to="/" aria-label="SDS Consulting home" onClick={() => setOpen(false)} className="flex min-w-0 items-center focus-visible:outline-2 focus-visible:outline-sky-300"><BrandWordmark /></Link>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-2 xl:flex">
           {links.map((l) => (

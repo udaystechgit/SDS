@@ -7,9 +7,9 @@ import { COMPANY_EMAIL } from "@/lib/company";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "Privacy Policy | SDS Consulting Services",
+      title: "Privacy Policy | SDS Consulting",
       description:
-        "Learn how SDS Consulting Services handles website analytics, contact inquiries, recruitment information, and privacy choices.",
+        "Learn how SDS Consulting handles website analytics, contact inquiries, recruitment information, and privacy choices.",
       path: "/privacy",
     }),
   }),
@@ -31,7 +31,7 @@ function PrivacyPage() {
             <section>
               <h2 className="text-xl font-heading font-bold text-foreground">Information you provide</h2>
               <p className="mt-2">
-                When you contact SDS Consulting Services, we may collect the information you submit,
+                When you contact SDS Consulting LLC, we may collect the information you submit,
                 such as your name, business email, company, phone number, service interest, and
                 message. Recruitment forms may also request professional information and resume
                 materials. We use this information to respond to inquiries, evaluate business needs,
@@ -74,7 +74,7 @@ function PrivacyPage() {
               <p className="mt-2">
                 We may use service providers that support website hosting, data storage, analytics,
                 communications, recruiting, and security. These providers may process information as
-                needed to provide their services to SDS Consulting Services.
+                needed to provide their services to SDS Consulting LLC.
               </p>
             </section>
 

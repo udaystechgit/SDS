@@ -13,7 +13,7 @@ export function Footer() {
     <footer className="bg-[#06101c] text-white">
       <div className="mx-auto grid max-w-7xl gap-6 px-5 py-7 sm:px-8 md:grid-cols-[1fr_1fr_1.2fr] md:items-center">
         <div className="min-w-0">
-          <Link to="/" className="inline-flex" aria-label="SDS Consulting Services home">
+          <Link to="/" className="inline-flex" aria-label="SDS Consulting home">
             <BrandWordmark compact />
           </Link>
           <p className="mt-2 text-xs leading-relaxed text-white/80">Technology · Infrastructure · Staffing</p>
@@ -32,7 +32,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/15">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-3 text-xs text-white/75 sm:px-8">
-          <span>© {new Date().getFullYear()} SDS Consulting Services. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} SDS Consulting LLC. All rights reserved.</span>
           <Link to="/privacy" className="hover:text-white hover:underline">Privacy Policy</Link>
         </div>
       </div>

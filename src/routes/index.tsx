@@ -8,8 +8,8 @@ import team from "@/assets/technical-team.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "SDS Consulting Services | AI Data Center Staffing & Infrastructure Experts",
-      description: "SDS Consulting Services provides AI data center staffing, infrastructure deployment, cloud support, network cabling, power and cooling, and 24/7 monitoring for enterprise clients.",
+      title: "SDS Consulting | AI Data Center Staffing & Infrastructure Experts",
+      description: "SDS Consulting provides AI data center staffing, infrastructure deployment, cloud support, network cabling, power and cooling, and 24/7 monitoring for enterprise clients.",
       path: "/",
     }),
   }),

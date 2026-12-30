@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { Briefcase, Heart, GraduationCap, Globe, ArrowRight } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-header.webp";
+import { BrandWordmark } from "@/components/BrandWordmark";
 import heroPhoto from "@/assets/hero-data-center.webp";
 import teamPhoto from "@/assets/technical-team.webp";
 import { trackAnalyticsEvent } from "@/lib/analytics";
@@ -19,9 +19,9 @@ import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 export const Route = createFileRoute("/careers")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "Careers | Join SDS Consulting Services",
+      title: "Careers | Join SDS Consulting",
       description:
-        "Build your career with SDS Consulting Services in AI infrastructure, data center operations, cloud support, network systems, and enterprise technology services.",
+        "Build your career with SDS Consulting in AI infrastructure, data center operations, cloud support, network systems, and enterprise technology services.",
       path: "/careers",
     }),
   }),
@@ -381,7 +381,7 @@ function CareersPage() {
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="bg-white border-t-2 border-[color:var(--brand-deep)] p-5 sm:p-10">
             <div className="flex items-center gap-4 mb-6">
-              <img src={logo} alt="SDS Consulting Services" className="h-auto w-36 rounded-sm object-contain" />
+              <BrandWordmark compact light />
               <div>
                 <h2 className="text-2xl font-heading font-bold">Apply to SDS</h2>
                 <p className="text-sm text-muted-foreground">

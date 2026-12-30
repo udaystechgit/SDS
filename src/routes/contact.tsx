@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { Mail, Phone, MapPin, Clock, ArrowRight, CheckCircle2 } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-header.webp";
+import { BrandWordmark } from "@/components/BrandWordmark";
 import heroPhoto from "@/assets/hero-data-center.webp";
 import teamPhoto from "@/assets/technical-team.webp";
 import {
@@ -24,9 +24,9 @@ import { buildSeoMeta } from "@/lib/seo";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "Contact SDS Consulting Services | Request AI Data Center Support",
+      title: "Contact SDS Consulting | Request AI Data Center Support",
       description:
-        "Contact SDS Consulting Services for AI data center staffing, infrastructure deployment, cloud and DevOps support, network cabling, monitoring, and enterprise support needs.",
+        "Contact SDS Consulting for AI data center staffing, infrastructure deployment, cloud and DevOps support, network cabling, monitoring, and enterprise support needs.",
       path: "/contact",
     }),
   }),
@@ -261,12 +261,7 @@ function ContactPage() {
 
           <div className="lg:col-span-2 space-y-6">
             <div className="rounded-xl bg-[color:var(--navy)] text-white p-8 shadow-sm">
-              <img
-                src={logo}
-                alt="SDS Consulting Services"
-                className="mb-5 h-auto w-48 object-contain"
-              />
-              <h2 className="font-heading font-bold text-xl">SDS Consulting Services</h2>
+              <div className="mb-5"><BrandWordmark /></div>
               <p className="mt-1 text-sm text-white/70">
                 AI Data Center Staffing & Infrastructure Experts
               </p>
@@ -319,7 +314,7 @@ function ContactPage() {
             <div className="rounded-xl bg-card border border-border p-6">
               <h3 className="font-heading font-bold">Caledonia Headquarters</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Our Caledonia office supports SDS Consulting Services operations, recruiting, and
+                Our Caledonia office supports SDS Consulting operations, recruiting, and
                 client coordination. Visits by appointment only.
               </p>
             </div>
