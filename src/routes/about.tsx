@@ -3,7 +3,9 @@ import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Target, Eye, Award, Shield, Zap, Heart } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-v2.png";
+import logo from "@/assets/brand/sds-logo-header.webp";
+import heroPhoto from "@/assets/hero-data-center.webp";
+import teamPhoto from "@/assets/technical-team.webp";
 import { buildSeoMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/about")({
@@ -48,7 +50,7 @@ function AboutPage() {
         eyebrow="About SDS"
         title="Built for the Future of AI Infrastructure"
         description="Based in Caledonia, Wisconsin, SDS Consulting Services blends elite consulting rigor with hands-on data center expertise."
-        image="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1920&q=80"
+        image={heroPhoto}
         showLogo
       />
 
@@ -57,8 +59,8 @@ function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <div className="overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80"
-              alt="Modern workplace"
+              src={teamPhoto}
+              alt="Illustrative technical professionals reviewing equipment"
               className="h-full w-full object-cover"
               loading="lazy"
             />
@@ -96,10 +98,7 @@ function AboutPage() {
             </div>
             <h2 className="mt-2 text-2xl md:text-3xl font-heading font-bold">The SDS mark</h2>
             <p className="mt-3 text-muted-foreground leading-relaxed">
-              Our logo brings together two interlocking circuit shapes — a metaphor for the human +
-              machine partnership that defines modern AI infrastructure. The deep blue represents
-              trust and engineering precision; the silver represents the physical hardware we deploy
-              and maintain.
+              The SDS mark combines a flowing silver and blue symbol with a digital pixel motif, reflecting our focus on technology, infrastructure and talent.
             </p>
           </div>
         </div>

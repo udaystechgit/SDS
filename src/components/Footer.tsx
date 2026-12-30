@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/brand/sds-logo-v2.png";
+import logo from "@/assets/brand/sds-logo-header.webp";
 import {
   COMPANY_ADDRESS,
   COMPANY_EMAIL,
@@ -14,7 +14,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-6 px-5 py-7 sm:px-8 md:grid-cols-[1fr_1fr_1.2fr] md:items-center">
         <div className="min-w-0">
           <Link to="/" className="inline-flex" aria-label="SDS Consulting Services home">
-            <img src={logo} alt="SDS Consulting Services" className="h-auto max-h-16 w-40 object-contain object-left"/>
+            <img src={logo} alt="SDS Consulting Services" width={1000} height={302} className="h-auto w-52 max-w-full rounded-sm object-contain object-left"/>
           </Link>
           <p className="mt-2 text-xs leading-relaxed text-white/80">Technology · Infrastructure · Staffing</p>
         </div>

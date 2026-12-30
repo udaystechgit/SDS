@@ -3,7 +3,9 @@ import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { Briefcase, Heart, GraduationCap, Globe, ArrowRight } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-v2.png";
+import logo from "@/assets/brand/sds-logo-header.webp";
+import heroPhoto from "@/assets/hero-data-center.webp";
+import teamPhoto from "@/assets/technical-team.webp";
 import { trackAnalyticsEvent } from "@/lib/analytics";
 import { buildSeoMeta } from "@/lib/seo";
 import { getPublishedJobRequirements, readJobRequirements, type JobRequirement } from "@/lib/jobs";
@@ -252,7 +254,7 @@ function CareersPage() {
         eyebrow="Careers"
         title="Build Your Career in AI Infrastructure"
         description="Join a Caledonia-headquartered team deploying the data centers that power tomorrow's AI."
-        image="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=80"
+        image={heroPhoto}
         showLogo
       />
 
@@ -354,8 +356,8 @@ function CareersPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <div className="overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80"
-              alt="SDS team culture"
+              src={teamPhoto}
+              alt="Illustrative data center technicians at work"
               className="h-full w-full object-cover"
               loading="lazy"
             />
@@ -379,7 +381,7 @@ function CareersPage() {
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="bg-white border-t-2 border-[color:var(--brand-deep)] p-5 sm:p-10">
             <div className="flex items-center gap-4 mb-6">
-              <img src={logo} alt="SDS Consulting Services" className="h-16 w-20 object-contain" />
+              <img src={logo} alt="SDS Consulting Services" className="h-auto w-36 rounded-sm object-contain" />
               <div>
                 <h2 className="text-2xl font-heading font-bold">Apply to SDS</h2>
                 <p className="text-sm text-muted-foreground">

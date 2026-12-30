@@ -3,7 +3,9 @@ import { useRef, useState } from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
 import { Mail, Phone, MapPin, Clock, ArrowRight, CheckCircle2 } from "lucide-react";
-import logo from "@/assets/brand/sds-logo-v2.png";
+import logo from "@/assets/brand/sds-logo-header.webp";
+import heroPhoto from "@/assets/hero-data-center.webp";
+import teamPhoto from "@/assets/technical-team.webp";
 import {
   contactSubmissionSchema,
   submitContactInquiryFn,
@@ -119,7 +121,7 @@ function ContactPage() {
         eyebrow="Contact"
         title="Let's Talk About Your Infrastructure Needs"
         description="Tell us about your project. Connect with our Caledonia team to discuss your requirements."
-        image="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1920&q=80"
+        image={heroPhoto}
       />
 
       <section className="py-16 lg:py-24">
@@ -308,8 +310,8 @@ function ContactPage() {
             </div>
             <div className="rounded-xl overflow-hidden border border-border img-hover-zoom">
               <img
-                src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80"
-                alt="Illustrative city skyline"
+                src={teamPhoto}
+                alt="Illustrative technical infrastructure team"
                 className="h-64 w-full object-cover"
                 loading="lazy"
               />

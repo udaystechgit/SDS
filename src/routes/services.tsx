@@ -1,3 +1,4 @@
+import heroPhoto from "@/assets/hero-data-center.webp";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHero } from "@/components/PageHero";
@@ -43,7 +44,7 @@ const it: Service[] = [
     title: "AI Infrastructure Deployment",
     text: "Design, deploy, and optimize GPU-dense compute for AI training and inference.",
     image:
-      "https://images.unsplash.com/photo-1591808216268-ce0b82787efe?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-0.webp",
     bullets: ["NVIDIA HGX / DGX deployments", "InfiniBand & RoCE fabrics", "Model serving & MLOps"],
     idealFor: ["AI Startups", "Hyperscalers", "Research Labs"],
   },
@@ -52,7 +53,7 @@ const it: Service[] = [
     title: "Cloud & DevOps",
     text: "Multi-cloud architecture, CI/CD, Kubernetes, and infrastructure-as-code at scale.",
     image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-1.webp",
     bullets: ["AWS / Azure / GCP", "Kubernetes & Terraform", "Observability & SRE"],
     idealFor: ["SaaS", "FinTech", "Enterprise IT"],
   },
@@ -61,7 +62,7 @@ const it: Service[] = [
     title: "Network Systems",
     text: "Spine-leaf architectures, SDN, and secure connectivity for modern workloads.",
     image:
-      "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-2.webp",
     bullets: ["Spine-leaf design", "BGP / EVPN-VXLAN", "Zero-trust networking"],
     idealFor: ["Data Centers", "Colos", "Edge Sites"],
   },
@@ -70,7 +71,7 @@ const it: Service[] = [
     title: "24/7 Monitoring & NOC",
     text: "Proactive alerting, incident response, and uptime SLAs you can stake your business on.",
     image:
-      "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-3.webp",
     bullets: ["Follow-the-sun NOC", "Custom runbooks", "ITIL-aligned response"],
     idealFor: ["MSPs", "Operators", "Enterprises"],
   },
@@ -82,7 +83,7 @@ const dc: Service[] = [
     title: "Data Center Staffing",
     text: "Vetted, certified technicians ready to deploy on-site, on short notice.",
     image:
-      "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-4.webp",
     bullets: ["Background-checked staff", "Surge capacity", "Project & permanent placement"],
     idealFor: ["Colos", "Hyperscalers", "Enterprises"],
   },
@@ -91,7 +92,7 @@ const dc: Service[] = [
     title: "Rack & Stack",
     text: "Server install, cabling, labeling, and commissioning across thousands of nodes.",
     image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-5.webp",
     bullets: ["Site surveys", "Bulk deployments", "QA & sign-off"],
     idealFor: ["New Builds", "Refresh Projects"],
   },
@@ -100,7 +101,7 @@ const dc: Service[] = [
     title: "Network Cabling",
     text: "Structured copper and fiber cabling for high-density, high-speed environments.",
     image:
-      "https://images.unsplash.com/photo-1606166187734-a4cb74079037?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-6.webp",
     bullets: ["MPO / OS2 fiber", "Cat6A copper", "Documentation & testing"],
     idealFor: ["Colos", "Campuses", "AI Halls"],
   },
@@ -109,7 +110,7 @@ const dc: Service[] = [
     title: "Power & Cooling",
     text: "PDU, UPS, CRAC and liquid cooling expertise for next-generation AI workloads.",
     image:
-      "https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-7.webp",
     bullets: ["Hot/cold aisle containment", "Liquid cooling", "Capacity planning"],
     idealFor: ["GPU Halls", "HPC Sites"],
   },
@@ -118,7 +119,7 @@ const dc: Service[] = [
     title: "Remote Hands",
     text: "On-demand smart hands available globally, 24/7, with rigorous SLAs.",
     image:
-      "https://images.unsplash.com/photo-1551808525-51a94da548ce?auto=format&fit=crop&w=1400&q=80",
+      "/media/service-8.webp",
     bullets: ["Tier 1–3 tasks", "Emergency dispatch", "Audit-ready reporting"],
     idealFor: ["Global Operators", "MSPs"],
   },
@@ -175,7 +176,7 @@ function ServicesPage() {
         eyebrow="What we deliver"
         title="AI, IT & Data Center Infrastructure Services"
         description="Two complementary practices — IT & AI services, plus end-to-end physical data center operations. One trusted partner."
-        image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1920&q=80"
+        image={heroPhoto}
       />
 
       <section id="it-ai" className="py-12 lg:py-16">
