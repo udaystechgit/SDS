@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/brand/sds-logo-header.webp";
+import { BrandWordmark } from "./BrandWordmark";
 import {
   COMPANY_ADDRESS,
   COMPANY_EMAIL,
@@ -10,11 +10,11 @@ import {
 
 export function Footer() {
   return (
-    <footer className="bg-[color:var(--navy)] text-white">
+    <footer className="bg-[#06101c] text-white">
       <div className="mx-auto grid max-w-7xl gap-6 px-5 py-7 sm:px-8 md:grid-cols-[1fr_1fr_1.2fr] md:items-center">
         <div className="min-w-0">
           <Link to="/" className="inline-flex" aria-label="SDS Consulting Services home">
-            <img src={logo} alt="SDS Consulting Services" width={1000} height={302} className="h-auto w-52 max-w-full rounded-sm object-contain object-left"/>
+            <BrandWordmark compact />
           </Link>
           <p className="mt-2 text-xs leading-relaxed text-white/80">Technology · Infrastructure · Staffing</p>
         </div>

@@ -2,7 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { COMPANY_PHONE_DISPLAY, COMPANY_PHONE_TEL } from "@/lib/company";
-import logo from "@/assets/brand/sds-logo-header.webp";
+import { BrandWordmark } from "./BrandWordmark";
+import { ArrowUpRight } from "lucide-react";
 
 const links = [
   { to: "/", label: "Home" },
@@ -17,48 +18,41 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
 
   return (
     <header
-      className={immersive ? "fixed top-3 inset-x-3 sm:inset-x-6 z-50 rounded-lg border border-white/15 bg-[#07101f]/95 backdrop-blur-md text-white" : "fixed top-0 inset-x-0 z-50 border-b border-white/15 bg-[#07101f] text-white shadow-sm"}
+      className={immersive ? "fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#06101c]/90 text-white backdrop-blur-xl" : "fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#06101c] text-white shadow-sm"}
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
-        <Link to="/" className="flex min-w-0 items-center gap-3 group">
-          <img
-            src={logo}
-            alt="SDS Consulting Services"
-            width={1000} height={302}
-            className="h-auto w-[172px] rounded-sm object-contain sm:w-[220px] lg:w-[240px]"
-          />
-        </Link>
+      <div className="mx-auto flex h-[72px] max-w-[1600px] items-center justify-between gap-3 px-5 sm:px-8 lg:h-[88px] lg:px-12">
+        <Link to="/" aria-label="SDS Consulting Services home" onClick={() => setOpen(false)} className="flex min-w-0 items-center focus-visible:outline-2 focus-visible:outline-sky-300"><BrandWordmark /></Link>
 
-        <nav className="hidden xl:flex items-center gap-1">
+        <nav aria-label="Main navigation" className="hidden items-center gap-2 xl:flex">
           {links.map((l) => (
             <Link
               key={l.to}
               to={l.to}
               activeOptions={{ exact: l.to === "/" }}
               activeProps={{ className: "text-sky-300" }}
-              className="px-3 py-2 text-sm font-medium text-white hover:text-sky-300 transition-colors"
+              className="px-3 py-3 text-sm font-medium text-slate-200 transition-colors hover:text-sky-300"
             >
               {l.label}
             </Link>
           ))}
           <a
             href={`tel:${COMPANY_PHONE_TEL}`}
-            className="ml-3 inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold text-[color:var(--brand-deep)] border border-border bg-white/80 hover:bg-secondary transition-colors"
+            className="ml-2 inline-flex items-center gap-2 px-3 py-3 text-sm font-medium text-slate-200 transition-colors hover:text-sky-300"
           >
             <Phone className="h-4 w-4" />
             {COMPANY_PHONE_DISPLAY}
           </a>
           <Link
             to="/contact"
-            className="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-brand shadow-brand hover:opacity-95"
+            className="inline-flex items-center gap-5 bg-[#1da1f2] px-5 py-3.5 text-sm font-bold text-[#06101c] transition-colors hover:bg-[#7dd3fc]"
           >
-            Get a Quote
+            Get a Quote <ArrowUpRight className="h-4 w-4" />
           </Link>
         </nav>
 
         <button
           aria-label="Toggle menu" aria-expanded={open} aria-controls="mobile-navigation"
-          className="xl:hidden p-2 rounded-md hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-sky-300"
+          className="xl:hidden shrink-0 p-2 rounded-md hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-sky-300"
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -66,7 +60,7 @@ export function Navbar({ immersive = false }: { immersive?: boolean }) {
       </div>
 
       {open && (
-        <div id="mobile-navigation" className="xl:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white text-slate-900 border-t border-border">
+        <div id="mobile-navigation" className="xl:hidden max-h-[calc(100dvh-72px)] overflow-y-auto bg-white text-slate-900 border-t border-border">
           <div className="px-4 py-3 flex flex-col gap-1">
             {links.map((l) => (
               <Link

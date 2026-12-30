@@ -8,7 +8,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Navbar immersive={immersive} />
-      <main className={immersive ? "flex-1" : "flex-1 pt-16 md:pt-20"}>{children}</main>
+      <main className={immersive ? "flex-1" : "flex-1 pt-[72px] lg:pt-[88px]"}>{children}</main>
       <Footer />
     </div>
   );
